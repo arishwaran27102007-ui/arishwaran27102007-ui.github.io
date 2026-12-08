@@ -5,13 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta
     name="description"
-    content="Portfolio of Arishwaran J (AJ) — B.Tech IT Student (2025–2029) at Sri Ramakrishna Institute of Technology, Coimbatore. Building full-stack web apps, embedded systems, and local AI tools."
+    content="Portfolio of Arishwaran J (AJ), 2nd-year B.Tech (CS & IT) student at Sri Ramakrishna Institute of Technology, Coimbatore. Building full-stack web apps, local AI assistants, and embedded robotics."
   />
-  <title>Arishwaran J (AJ) — Portfolio</title>
+  <title>Arishwaran J (AJ) — Full-Stack, Local AI &amp; Embedded Systems Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
     rel="stylesheet"
   />
   <link rel="stylesheet" href="style.css" />
@@ -19,72 +19,89 @@
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <header class="site-header" id="top">
+  <!-- Sticky Glassmorphic Navbar -->
+  <header class="site-header" id="site-header">
     <div class="container header-inner">
-      <a href="#top" class="brand" aria-label="Arishwaran J Home">
-        <span class="brand-mark">AJ</span>
+      <a href="#home" class="brand" data-view-target="home" aria-label="Arishwaran J — Home view">
+        <span class="brand-logo">AJ<span class="accent-dot">.</span></span>
         <span class="brand-name">Arishwaran J</span>
       </a>
 
-      <button
-        class="nav-toggle"
-        id="nav-toggle"
-        type="button"
-        aria-expanded="false"
-        aria-controls="site-nav"
-        aria-label="Toggle navigation menu"
-      >
-        <span class="nav-toggle-bar"></span>
-        <span class="nav-toggle-bar"></span>
-        <span class="nav-toggle-bar"></span>
-      </button>
-
-      <nav class="site-nav" id="site-nav" aria-label="Primary Navigation">
-        <a href="#about" class="nav-link">About</a>
-        <a href="#skills" class="nav-link">Skills</a>
-        <a href="#projects" class="nav-link">Projects</a>
-        <a href="#certifications" class="nav-link">Certifications</a>
-        <a href="#contact" class="nav-link nav-cta">Contact</a>
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <button type="button" class="nav-link active" data-view-target="home" aria-current="page">Home</button>
+        <button type="button" class="nav-link" data-view-target="about">About</button>
+        <button type="button" class="nav-link" data-view-target="skills">Skills</button>
+        <button type="button" class="nav-link" data-view-target="projects">Projects</button>
+        <button type="button" class="nav-link" data-view-target="achievements">Achievements</button>
+        <button type="button" class="nav-link" data-view-target="contact">Contact</button>
+        <button type="button" class="nav-cta" data-view-target="contact">Let&apos;s Connect</button>
       </nav>
+
+      <button
+        type="button"
+        id="nav-toggle"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="mobile-nav-drawer"
+        aria-label="Open navigation menu"
+      >
+        <svg id="nav-icon-open" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" stroke-linecap="round" />
+        </svg>
+        <svg id="nav-icon-close" class="is-hidden" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M18 6L6 18M6 6l12 12" stroke-linecap="round" />
+        </svg>
+      </button>
     </div>
+
+    <!-- Mobile Drawer -->
+    <nav id="mobile-nav-drawer" class="mobile-nav is-hidden" aria-label="Mobile Navigation">
+      <button type="button" class="nav-link active" data-view-target="home" aria-current="page">Home</button>
+      <button type="button" class="nav-link" data-view-target="about">About</button>
+      <button type="button" class="nav-link" data-view-target="skills">Skills</button>
+      <button type="button" class="nav-link" data-view-target="projects">Projects</button>
+      <button type="button" class="nav-link" data-view-target="achievements">Achievements</button>
+      <button type="button" class="nav-link" data-view-target="contact">Contact</button>
+      <button type="button" class="nav-cta mobile-cta" data-view-target="contact">Let&apos;s Connect</button>
+    </nav>
   </header>
 
-  <main id="main-content">
-    <!-- Hero Section -->
-    <section class="hero section" aria-labelledby="hero-title">
+  <main id="main-content" class="views-main">
+    <!-- Hero View -->
+    <section id="view-home" data-view="home" class="view-panel hero-section">
       <div class="container hero-grid">
-        <div class="hero-content reveal">
-          <div class="status-pill">
-            <span class="status-dot" aria-hidden="true"></span>
-            <span>B.Tech IT Student &middot; 2025&ndash;2029</span>
+        <div class="hero-copy">
+          <div class="availability-badge">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Open to Internships &amp; Engineering Projects</span>
           </div>
 
-          <h1 id="hero-title" class="hero-title">
-            Arishwaran J <span class="accent-alias">(AJ)</span>
+          <h1 class="hero-title">
+            Shipping <span class="gradient-text">Full-Stack, Local AI</span> &amp; Embedded Systems.
           </h1>
 
-          <p class="hero-subtitle">
-            Information Technology undergraduate at
-            <strong>Sri Ramakrishna Institute of Technology, Coimbatore</strong>.
-            I build full-stack web portals, embedded hardware systems, and practical local AI workflows.
+          <p class="hero-description">
+            I&apos;m <strong>Arishwaran J (AJ)</strong>, a 2nd-year B.Tech (CS &amp; IT) student at
+            <strong>Sri Ramakrishna Institute of Technology (SRIT), Coimbatore</strong> (Class of 2029).
+            Whether it&apos;s containerized web portals, offline Android AI assistants, or autonomous
+            rescue rovers, I love taking real-world engineering ideas from prototype to deployment.
           </p>
 
           <div class="hero-actions">
-            <a href="#projects" class="btn btn-primary">
-              <span>Explore Projects</span>
+            <button type="button" class="btn btn-primary" data-view-target="projects">
+              <span>Explore Live Projects</span>
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                 <path d="M5 12h14M12 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" />
               </svg>
-            </a>
-            <a href="#contact" class="btn btn-secondary">Contact Me</a>
+            </button>
+            <button type="button" class="btn btn-secondary" data-view-target="contact">Contact Me</button>
             <a
               href="https://github.com/arishwaran27102007-ui"
               target="_blank"
               rel="noopener noreferrer"
               class="btn btn-ghost"
-              aria-label="Visit Arishwaran J GitHub Profile"
             >
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                 <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
               </svg>
               <span>GitHub</span>
@@ -92,367 +109,423 @@
           </div>
         </div>
 
-        <aside class="hero-card reveal" aria-label="Developer Profile Summary">
-          <div class="terminal-bar">
-            <span class="dot dot-red" aria-hidden="true"></span>
-            <span class="dot dot-amber" aria-hidden="true"></span>
-            <span class="dot dot-green" aria-hidden="true"></span>
-            <span class="terminal-title">aj-profile.json</span>
+        <aside class="builder-card" aria-label="Builder Snapshot">
+          <div class="builder-card-bar">
+            <div class="window-dots" aria-hidden="true">
+              <span class="dot dot-red"></span>
+              <span class="dot dot-amber"></span>
+              <span class="dot dot-green"></span>
+            </div>
+            <span class="builder-filename">aj-builder.ts</span>
           </div>
-          <pre class="terminal-code"><code>{
-  <span class="key">"name"</span>: <span class="str">"Arishwaran J"</span>,
-  <span class="key">"alias"</span>: <span class="str">"AJ"</span>,
-  <span class="key">"degree"</span>: <span class="str">"B.Tech IT (2025–2029)"</span>,
-  <span class="key">"institute"</span>: <span class="str">"SRIT, Coimbatore"</span>,
-  <span class="key">"focus"</span>: [
-    <span class="str">"Full-Stack Web"</span>,
-    <span class="str">"Embedded &amp; IoT"</span>,
-    <span class="str">"Local AI Tooling"</span>
-  ]
-}</code></pre>
+          <div class="builder-card-body">
+            <p class="code-comment">// Identity &amp; Campus</p>
+            <p><span class="code-kw">const</span> builder = <span class="code-str">&quot;Arishwaran J (AJ)&quot;</span>;</p>
+            <p><span class="code-kw">const</span> campus = <span class="code-str">&quot;SRIT Coimbatore &middot; 2029&quot;</span>;</p>
+            <p><span class="code-kw">const</span> lab = <span class="code-str">&quot;Think Build Innovative Lab&quot;</span>;</p>
+
+            <div class="builder-divider"></div>
+            <p class="code-comment">// Core Focus Tracks</p>
+            <ul class="focus-list">
+              <li><span>01.</span> Full-Stack Web &amp; Dockerized Apps</li>
+              <li><span>02.</span> Offline-First Local AI &amp; GenAI</li>
+              <li><span>03.</span> Robotics, LoRa &amp; Embedded IoT</li>
+            </ul>
+          </div>
         </aside>
       </div>
     </section>
 
-    <!-- About & Education Section -->
-    <section id="about" class="section" aria-labelledby="about-title">
+    <!-- About View -->
+    <section id="view-about" data-view="about" class="view-panel section is-hidden">
       <div class="container">
-        <div class="section-head reveal">
-          <span class="section-eyebrow">01 / Background</span>
-          <h2 id="about-title" class="section-title">About &amp; Education</h2>
+        <div class="section-header">
+          <p class="section-eyebrow">01 / About</p>
+          <h2 class="section-title">Builder-First Engineering Mindset</h2>
         </div>
 
-        <div class="about-grid">
-          <article class="card reveal">
-            <div class="card-icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+        <div class="cards-grid-3">
+          <article class="info-card">
+            <div class="icon-box" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
                 <path d="M22 10v6M2 10l10-5 10 5-10 5z" stroke-linecap="round" stroke-linejoin="round" />
                 <path d="M6 12v5c3 3 9 3 12 0v-5" stroke-linecap="round" stroke-linejoin="round" />
               </svg>
             </div>
-            <p class="card-meta">2025 &ndash; 2029</p>
-            <h3 class="card-title">B.Tech Information Technology</h3>
-            <p class="card-subtitle">Sri Ramakrishna Institute of Technology, Coimbatore</p>
-            <p class="card-text">
-              Pursuing an undergraduate degree in Information Technology with hands-on work spanning
-              web engineering, systems programming, containerization, and microcontroller-based hardware.
+            <p class="card-kicker">Class of 2029</p>
+            <h3 class="card-heading">B.Tech (CS &amp; IT) at SRIT</h3>
+            <p class="card-copy">
+              2nd-year Computer Science &amp; Information Technology undergraduate at Sri Ramakrishna
+              Institute of Technology (SRIT), Coimbatore, building strong systems, database, and
+              algorithmic fundamentals.
             </p>
           </article>
 
-          <article class="card reveal">
-            <div class="card-icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                <path d="M16 18l6-6-6-6M8 6l-6 6 6 6" stroke-linecap="round" stroke-linejoin="round" />
+          <article class="info-card">
+            <div class="icon-box" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <polygon points="12 2 2 7 12 12 22 7 12 2" stroke-linecap="round" stroke-linejoin="round" />
+                <polyline points="2 17 12 22 22 17" stroke-linecap="round" stroke-linejoin="round" />
+                <polyline points="2 12 12 17 22 12" stroke-linecap="round" stroke-linejoin="round" />
               </svg>
             </div>
-            <p class="card-meta">Core Interests</p>
-            <h3 class="card-title">From Web Portals to Embedded Systems</h3>
-            <p class="card-text">
-              I enjoy connecting software and hardware &mdash; shipping full-stack web applications with React,
-              Next.js, and SQL while also prototyping autonomous robotics on Arduino UNO / ESP32 and running
-              offline AI assistants locally on Android.
+            <p class="card-kicker">Applied Engineering</p>
+            <h3 class="card-heading">Think Build Innovative Lab</h3>
+            <p class="card-copy">
+              Actively developing real-time projects at Think Build Innovative Lab&mdash;turning ideas
+              into deployed full-stack web platforms, containerized services, and hackathon prototypes.
+            </p>
+          </article>
+
+          <article class="info-card">
+            <div class="icon-box" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="4" y="4" width="16" height="16" rx="2" />
+                <rect x="9" y="9" width="6" height="6" />
+                <path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3" stroke-linecap="round" />
+              </svg>
+            </div>
+            <p class="card-kicker">Cross-Stack Execution</p>
+            <h3 class="card-heading">Web, Privacy-First AI &amp; Robotics</h3>
+            <p class="card-copy">
+              Comfortable moving across the stack: TypeScript and Next.js interfaces, offline local
+              LLM pipelines on Android, and sensor-driven Arduino/ESP32 robotics with LoRa telemetry.
             </p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Skills Section -->
-    <section id="skills" class="section" aria-labelledby="skills-title">
+    <!-- Skills View -->
+    <section id="view-skills" data-view="skills" class="view-panel section is-hidden">
       <div class="container">
-        <div class="section-head section-head-row reveal">
+        <div class="section-header-row">
           <div>
-            <span class="section-eyebrow">02 / Technical Stack</span>
-            <h2 id="skills-title" class="section-title">Skills &amp; Technologies</h2>
+            <p class="section-eyebrow">02 / Technical Stack</p>
+            <h2 class="section-title">Skills &amp; Tooling</h2>
           </div>
-
-          <div class="filter-group" role="tablist" aria-label="Filter skills by category">
-            <button class="filter-btn active" type="button" data-filter="all" role="tab" aria-selected="true">All</button>
-            <button class="filter-btn" type="button" data-filter="languages" role="tab" aria-selected="false">Languages</button>
-            <button class="filter-btn" type="button" data-filter="web" role="tab" aria-selected="false">Web</button>
-            <button class="filter-btn" type="button" data-filter="infra-hw" role="tab" aria-selected="false">DevOps &amp; Hardware</button>
-          </div>
+          <p class="section-subtitle">
+            Core languages, frameworks, AI runtimes, and hardware platforms used in shipped builds.
+          </p>
         </div>
 
-        <ul class="skills-grid" id="skills-grid">
-          <li class="skill-card reveal" data-category="languages">
-            <span class="skill-tag">Language</span>
-            <span class="skill-name">C</span>
-          </li>
-          <li class="skill-card reveal" data-category="languages">
-            <span class="skill-tag">Language</span>
-            <span class="skill-name">C++</span>
-          </li>
-          <li class="skill-card reveal" data-category="languages">
-            <span class="skill-tag">Language</span>
-            <span class="skill-name">Python</span>
-          </li>
-          <li class="skill-card reveal" data-category="languages">
-            <span class="skill-tag">Database</span>
-            <span class="skill-name">SQL</span>
-          </li>
-          <li class="skill-card reveal" data-category="web">
-            <span class="skill-tag">Markup</span>
-            <span class="skill-name">HTML</span>
-          </li>
-          <li class="skill-card reveal" data-category="web">
-            <span class="skill-tag">Styling</span>
-            <span class="skill-name">CSS</span>
-          </li>
-          <li class="skill-card reveal" data-category="web">
-            <span class="skill-tag">Language</span>
-            <span class="skill-name">JavaScript</span>
-          </li>
-          <li class="skill-card reveal" data-category="web">
-            <span class="skill-tag">Frontend</span>
-            <span class="skill-name">React</span>
-          </li>
-          <li class="skill-card reveal" data-category="web">
-            <span class="skill-tag">Framework</span>
-            <span class="skill-name">Next.js</span>
-          </li>
-          <li class="skill-card reveal" data-category="infra-hw">
-            <span class="skill-tag">DevOps</span>
-            <span class="skill-name">Docker</span>
-          </li>
-          <li class="skill-card reveal" data-category="infra-hw">
-            <span class="skill-tag">Embedded</span>
-            <span class="skill-name">Arduino</span>
-          </li>
-          <li class="skill-card reveal" data-category="infra-hw">
-            <span class="skill-tag">IoT</span>
-            <span class="skill-name">ESP32</span>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section id="projects" class="section" aria-labelledby="projects-title">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="section-eyebrow">03 / Featured Work</span>
-          <h2 id="projects-title" class="section-title">Projects</h2>
-        </div>
-
-        <div class="projects-grid">
-          <!-- Project 1 -->
-          <article class="project-card reveal">
-            <div class="project-top">
-              <span class="project-index">01</span>
-              <span class="project-badge">Full-Stack Web</span>
-            </div>
-            <h3 class="project-title">AJV CollegeConnect</h3>
-            <p class="project-desc">
-              A full-stack college web portal built to centralize campus resources, workflows, and student connectivity.
-            </p>
-            <ul class="tech-list" aria-label="Technologies used">
-              <li>Full-Stack Portal</li>
-              <li>Web App</li>
-              <li>Render</li>
-            </ul>
-            <div class="project-links">
-              <a
-                href="https://github.com/arishwaran27102007-ui/ajv-collegeconnect"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="project-link"
-              >
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
-                </svg>
-                <span>GitHub Repo</span>
-              </a>
-              <a
-                href="https://ajv-collegeconnect-1.onrender.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="project-link project-link-primary"
-              >
-                <span>Live Demo</span>
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                  <path d="M7 17L17 7M7 7h10v10" stroke-linecap="round" stroke-linejoin="round" />
-                </svg>
-              </a>
-            </div>
-          </article>
-
-          <!-- Project 2 -->
-          <article class="project-card reveal">
-            <div class="project-top">
-              <span class="project-index">02</span>
-              <span class="project-badge">Embedded Robotics</span>
-            </div>
-            <h3 class="project-title">Autonomous Obstacle-Avoidance Robot</h3>
-            <p class="project-desc">
-              A microcontroller-driven mobile robot using an Arduino UNO and an ultrasonic sensor to detect nearby
-              obstacles and dynamically adjust its path without manual control.
-            </p>
-            <ul class="tech-list" aria-label="Technologies used">
-              <li>Arduino UNO</li>
-              <li>Ultrasonic Sensor</li>
-              <li>C / C++</li>
-            </ul>
-            <div class="project-links">
-              <span class="project-note">Hardware Prototype</span>
-            </div>
-          </article>
-
-          <!-- Project 3 -->
-          <article class="project-card reveal">
-            <div class="project-top">
-              <span class="project-index">03</span>
-              <span class="project-badge">On-Device AI</span>
-            </div>
-            <h3 class="project-title">Local Android Personal Assistant</h3>
-            <p class="project-desc">
-              A privacy-friendly personal assistant running locally on Android by combining Termux, Python scripting,
-              and PocketPal AI without relying on external cloud endpoints.
-            </p>
-            <ul class="tech-list" aria-label="Technologies used">
-              <li>Termux</li>
+        <div class="cards-grid-2">
+          <article class="info-card">
+            <h3 class="card-heading">Languages</h3>
+            <p class="card-subcopy">Systems, application, and database programming foundations.</p>
+            <ul class="pill-list">
+              <li>C</li>
+              <li>C++</li>
               <li>Python</li>
-              <li>PocketPal AI</li>
+              <li>SQL / PL-SQL</li>
+              <li>TypeScript</li>
+              <li>JavaScript</li>
             </ul>
-            <div class="project-links">
-              <span class="project-note">Local Android Workflow</span>
-            </div>
+          </article>
+
+          <article class="info-card">
+            <h3 class="card-heading">Web &amp; Cloud</h3>
+            <p class="card-subcopy">Modern full-stack interfaces, backend services, and containers.</p>
+            <ul class="pill-list">
+              <li>React</li>
+              <li>Next.js</li>
+              <li>Node.js</li>
+              <li>Tailwind CSS</li>
+              <li>Docker</li>
+            </ul>
+          </article>
+
+          <article class="info-card">
+            <h3 class="card-heading">AI &amp; Data</h3>
+            <p class="card-subcopy">Offline-first local LLMs, generative diffusion, and data visualization.</p>
+            <ul class="pill-list">
+              <li>PocketPal AI (GGUF)</li>
+              <li>Generative Diffusion</li>
+              <li>Edge TTS</li>
+              <li>Data Visualization</li>
+            </ul>
+          </article>
+
+          <article class="info-card">
+            <h3 class="card-heading">Embedded &amp; Hardware</h3>
+            <p class="card-subcopy">Microcontrollers, telemetry buses, and autonomous robotics.</p>
+            <ul class="pill-list">
+              <li>Arduino</li>
+              <li>ESP32</li>
+              <li>ESP32-CAM</li>
+              <li>LoRa SX1276/SX1278</li>
+              <li>HC-SR04 &amp; L298N</li>
+            </ul>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Certifications Section -->
-    <section id="certifications" class="section" aria-labelledby="certs-title">
+    <!-- Projects View -->
+    <section id="view-projects" data-view="projects" class="view-panel section is-hidden">
       <div class="container">
-        <div class="section-head reveal">
-          <span class="section-eyebrow">04 / Credentials</span>
-          <h2 id="certs-title" class="section-title">Certifications</h2>
-        </div>
-
-        <div class="certs-grid">
-          <article class="cert-card reveal">
-            <div class="cert-badge" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                <circle cx="12" cy="8" r="6" />
-                <path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11" stroke-linecap="round" stroke-linejoin="round" />
-              </svg>
-            </div>
-            <div>
-              <p class="cert-issuer">IBM</p>
-              <h3 class="cert-title">IBM Clean Coding &amp; DevOps</h3>
-              <p class="cert-desc">Foundations of maintainable code practices, version control, and modern DevOps workflows.</p>
-            </div>
-          </article>
-
-          <article class="cert-card reveal">
-            <div class="cert-badge" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke-linecap="round" stroke-linejoin="round" />
-              </svg>
-            </div>
-            <div>
-              <p class="cert-issuer">OPSWAT Academy</p>
-              <h3 class="cert-title">OPSWAT Academy Introduction to CIP</h3>
-              <p class="cert-desc">Core concepts in Critical Infrastructure Protection (CIP) and industrial cybersecurity defense.</p>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="section" aria-labelledby="contact-title">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="section-eyebrow">05 / Get In Touch</span>
-          <h2 id="contact-title" class="section-title">Contact</h2>
-        </div>
-
-        <div class="contact-grid">
-          <div class="card reveal">
-            <h3 class="card-title">Let&rsquo;s Connect</h3>
-            <p class="card-text">
-              Open to collaborating on web projects, embedded prototypes, and student engineering initiatives.
-              Feel free to reach out directly via email or GitHub.
+        <div class="section-header-row">
+          <div>
+            <p class="section-eyebrow">03 / Featured Builds</p>
+            <h2 class="section-title">Projects &amp; Live Viewer</h2>
+            <p class="section-subtitle">
+              Inspect live web deployments, terminal architectures, and embedded hardware systems
+              directly in the interactive project modal.
             </p>
+          </div>
 
-            <div class="contact-items">
-              <div class="contact-item">
-                <div>
-                  <span class="contact-label">Email</span>
-                  <a href="mailto:arishwaran27102007@gmail.com" class="contact-value">
-                    arishwaran27102007@gmail.com
-                  </a>
-                </div>
-                <button
-                  type="button"
-                  class="copy-btn"
-                  id="copy-email-btn"
-                  data-email="arishwaran27102007@gmail.com"
-                  aria-label="Copy email address"
-                >
-                  Copy
-                </button>
-              </div>
+          <div class="filter-tabs" role="tablist" aria-label="Filter projects by category">
+            <button type="button" class="filter-tab active" role="tab" aria-selected="true" data-category="All">All</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-category="Full-Stack">Full-Stack</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-category="AI & GenAI">AI &amp; GenAI</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-category="Robotics & IoT">Robotics &amp; IoT</button>
+          </div>
+        </div>
 
-              <div class="contact-item">
-                <div>
-                  <span class="contact-label">GitHub</span>
-                  <a
-                    href="https://github.com/arishwaran27102007-ui"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="contact-value"
-                  >
-                    github.com/arishwaran27102007-ui
-                  </a>
-                </div>
-                <a
-                  href="https://github.com/arishwaran27102007-ui"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="copy-btn"
-                >
-                  Open
+        <div id="projects-grid" class="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- Achievements & Certifications View -->
+    <section id="view-achievements" data-view="achievements" class="view-panel section is-hidden">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">04 / Credentials &amp; Competitions</p>
+          <h2 class="section-title">Achievements &amp; Certifications</h2>
+        </div>
+
+        <div class="cards-grid-3">
+          <article class="info-card">
+            <div class="card-top-row">
+              <span class="icon-box" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <circle cx="12" cy="8" r="6" />
+                  <path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <span class="kind-badge kind-cert">Certification</span>
+            </div>
+            <p class="card-kicker">OPSWAT Academy &middot; Credly</p>
+            <h3 class="card-heading">Introduction to Critical Infrastructure Protection (CIP)</h3>
+            <p class="card-copy">
+              Core cybersecurity principles for protecting industrial control systems and critical
+              infrastructure.
+            </p>
+          </article>
+
+          <article class="info-card">
+            <div class="card-top-row">
+              <span class="icon-box" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <circle cx="12" cy="8" r="6" />
+                  <path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <span class="kind-badge kind-cert">Certification</span>
+            </div>
+            <p class="card-kicker">Excelerate</p>
+            <h3 class="card-heading">Data Visualization Associate</h3>
+            <p class="card-copy">
+              Transforming structured datasets into clear analytical dashboards and decision-ready
+              visuals.
+            </p>
+          </article>
+
+          <article class="info-card">
+            <div class="card-top-row">
+              <span class="icon-box" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <circle cx="12" cy="8" r="6" />
+                  <path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <span class="kind-badge kind-cert">Certification</span>
+            </div>
+            <p class="card-kicker">Outskill</p>
+            <h3 class="card-heading">C136 Generative AI Mastermind</h3>
+            <p class="card-copy">
+              Applied generative AI workflows, prompt engineering, and practical AI system design.
+            </p>
+          </article>
+
+          <article class="info-card">
+            <div class="card-top-row">
+              <span class="icon-box" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M6 9H4.5a2.5 2.5 0 010-5H6M18 9h1.5a2.5 2.5 0 000-5H18M4 22h16M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22M18 2H6v7a6 6 0 0012 0V2z" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <span class="kind-badge kind-hack">Hackathon</span>
+            </div>
+            <p class="card-kicker">National Hackathon</p>
+            <h3 class="card-heading">Smart India Hackathon (SIH) 2026 &mdash; PS 26039</h3>
+            <p class="card-copy">
+              Architected an AI-Powered Underground Mine Safety &amp; Rescue Rover with gas, thermal,
+              and LoRa telemetry.
+            </p>
+          </article>
+
+          <article class="info-card">
+            <div class="card-top-row">
+              <span class="icon-box" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M6 9H4.5a2.5 2.5 0 010-5H6M18 9h1.5a2.5 2.5 0 000-5H18M4 22h16M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22M18 2H6v7a6 6 0 0012 0V2z" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <span class="kind-badge kind-hack">Hackathon</span>
+            </div>
+            <p class="card-kicker">ISRO</p>
+            <h3 class="card-heading">ISRO Bharatiya Antariksh Hackathon 2026</h3>
+            <p class="card-copy">
+              Built SoFDiff, a generative AI diffusion pipeline fusing LISS-IV optical and Sentinel-1
+              SAR imagery.
+            </p>
+          </article>
+
+          <article class="info-card">
+            <div class="card-top-row">
+              <span class="icon-box" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M6 9H4.5a2.5 2.5 0 010-5H6M18 9h1.5a2.5 2.5 0 000-5H18M4 22h16M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22M18 2H6v7a6 6 0 0012 0V2z" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <span class="kind-badge kind-hack">Hackathon</span>
+            </div>
+            <p class="card-kicker">ASME</p>
+            <h3 class="card-heading">ASME INNOVATE SDG Expo 2.0</h3>
+            <p class="card-copy">
+              Showcased practical engineering prototypes aligned with Sustainable Development Goals.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact View -->
+    <section id="view-contact" data-view="contact" class="view-panel section is-hidden">
+      <div class="container">
+        <div class="contact-panel">
+          <div class="contact-copy">
+            <p class="section-eyebrow">05 / Contact</p>
+            <h2 class="section-title">Let&apos;s Build Something Real</h2>
+            <p class="contact-text">
+              Open to software engineering internships, full-stack web builds, AI/GenAI research
+              prototypes, and hackathon collaborations. Reach out directly via email or explore my
+              repositories on GitHub.
+            </p>
+            <div class="contact-actions">
+              <a href="mailto:arishwaran27102007@gmail.com" class="btn btn-primary">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect x="2" y="4" width="20" height="16" rx="2" />
+                  <path d="M22 6l-10 7L2 6" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                <span>Send Email</span>
+              </a>
+              <button type="button" id="copy-email-btn" class="btn btn-secondary">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2" />
+                  <path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1" />
+                </svg>
+                <span id="copy-email-label">Copy Email</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="contact-cards">
+            <div class="contact-link-card">
+              <div>
+                <p class="contact-link-label">Direct Email</p>
+                <a href="mailto:arishwaran27102007@gmail.com" class="contact-link-value">
+                  arishwaran27102007@gmail.com
                 </a>
               </div>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="accent-icon" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="M22 6l-10 7L2 6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
             </div>
 
-            <p class="copy-feedback" id="copy-feedback" role="status" aria-live="polite"></p>
+            <a
+              href="https://github.com/arishwaran27102007-ui"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-link-card contact-link-hover"
+            >
+              <div>
+                <p class="contact-link-label">GitHub Profile</p>
+                <p class="contact-link-value">github.com/arishwaran27102007-ui</p>
+              </div>
+              <span class="github-arrow" aria-hidden="true">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
+                </svg>
+              </span>
+            </a>
           </div>
-
-          <form class="card contact-form reveal" id="contact-form" aria-label="Draft an email">
-            <h3 class="card-title">Quick Email Draft</h3>
-            <div class="form-field">
-              <label for="sender-name">Your Name</label>
-              <input id="sender-name" name="name" type="text" placeholder="Jane Doe" required />
-            </div>
-            <div class="form-field">
-              <label for="mail-subject">Subject</label>
-              <input id="mail-subject" name="subject" type="text" placeholder="Project collaboration" required />
-            </div>
-            <div class="form-field">
-              <label for="mail-message">Message</label>
-              <textarea
-                id="mail-message"
-                name="message"
-                rows="4"
-                placeholder="Hi AJ, I saw your portfolio..."
-                required
-              ></textarea>
-            </div>
-            <button type="submit" class="btn btn-primary btn-full">Open in Email Client</button>
-          </form>
         </div>
       </div>
     </section>
   </main>
 
+  <!-- Live Project Viewer Modal -->
+  <div
+    id="project-modal"
+    class="modal-backdrop is-hidden"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+  >
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <div class="modal-badges">
+            <span id="modal-category" class="project-cat-badge"></span>
+            <span id="modal-badge" class="project-sub-badge"></span>
+          </div>
+          <h3 id="modal-title" class="modal-title"></h3>
+          <p id="modal-subtitle" class="modal-subtitle"></p>
+        </div>
+        <button type="button" id="modal-close" class="modal-close" aria-label="Close project viewer">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M18 6L6 18M6 6l12 12" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-tabs-bar">
+        <div class="modal-tabs" role="tablist" aria-label="Project inspection views">
+          <button type="button" id="tab-preview" class="modal-tab active" role="tab" aria-selected="true">
+            Live Preview
+          </button>
+          <button type="button" id="tab-architecture" class="modal-tab" role="tab" aria-selected="false">
+            Engineering Breakdown
+          </button>
+        </div>
+
+        <div id="viewport-controls" class="viewport-controls is-hidden">
+          <div class="viewport-toggle">
+            <button type="button" id="vp-desktop" class="vp-btn active" aria-pressed="true">Desktop</button>
+            <button type="button" id="vp-mobile" class="vp-btn" aria-pressed="false">Mobile</button>
+          </div>
+          <a id="modal-open-tab" href="#" target="_blank" rel="noopener noreferrer" class="open-tab-btn">
+            Open Tab &nearr;
+          </a>
+        </div>
+      </div>
+
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Copy Toast -->
+  <div id="copy-toast" class="copy-toast is-hidden" role="status" aria-live="polite">
+    Copied arishwaran27102007@gmail.com to clipboard
+  </div>
+
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>&copy; <span id="year">2026</span> Arishwaran J (AJ). Built with HTML, CSS &amp; JavaScript.</p>
-      <a href="#top" class="back-to-top">Back to top &uarr;</a>
+      <p>&copy; <span id="year">2026</span> Arishwaran J (AJ) &middot; Sri Ramakrishna Institute of Technology (SRIT), Coimbatore</p>
+      <button type="button" class="back-to-top" data-view-target="home">Back to Home &uarr;</button>
     </div>
   </footer>
 
